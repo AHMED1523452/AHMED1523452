@@ -1,16 +1,16 @@
 ## 👋 Hi, I'm Ahmed Mohamed
 
-### 💻 Computer Science & Mathematics Student
+### 💻 .NET Backend Developer | Computer Science & Mathematics Student
 
-I'm a Computer Science and Mathematics student interested in **problem solving, algorithms, and software development**. I enjoy learning how things work and turning ideas into clean, working code.
+I'm a Computer Science and Mathematics student focused on **backend development with C# and ASP.NET Core**. I enjoy building clean, maintainable RESTful APIs and learning how to design reliable backend systems.
 
-- 🔭 Focused on **programming, data structures, and mathematical foundations**
-- 🌱 Continuously improving my software development and problem-solving skills
-- 🛠️ Interested in databases, algorithms, and writing clean, maintainable code
+- 🔭 Focused on **C#, .NET, ASP.NET Core, and RESTful API development**
+- 🌱 Continuously improving my backend development and problem-solving skills
+- 🛠️ Interested in databases, Entity Framework Core, API design, and clean code
 - 📫 Reach me at [Email](mailto:a7medmo7amed632@gmail.com)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Building+Clean+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Building+Clean+RESTful+APIs" alt="Typing SVG" />
 </p>
 
 ---
@@ -29,20 +29,27 @@ I'm a Computer Science and Mathematics student interested in **problem solving, 
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### Backend Development
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20CORE-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Web API](https://img.shields.io/badge/WEB%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF%20CORE-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### Databases
 
+![SQL Server](https://img.shields.io/badge/SQL%20SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Tools
+### Tools & API Testing
 
+![Visual Studio](https://img.shields.io/badge/VISUAL%20STUDIO-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LATEX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/SWAGGER-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 ---
 
