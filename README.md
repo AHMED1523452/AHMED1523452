@@ -67,10 +67,6 @@ I'm a Computer Science and Mathematics student focused on **backend development 
   <img src="https://streak-stats.demolab.com/?user=AHMED1523452&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHMED1523452&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
 ---
 
 ## 🐍 Contribution Snake
